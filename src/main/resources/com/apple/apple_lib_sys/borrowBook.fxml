@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="520.0" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.apple.apple_lib_sys.borrowBookController">
+   <center>
+      <AnchorPane prefHeight="400.0" prefWidth="332.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="logInLabel" alignment="CENTER" layoutX="191.0" layoutY="76.0" text="Borrow Book">
+               <font>
+                  <Font name="Courier New Bold" size="22.0" />
+               </font>
+            </Label>
+            <Label fx:id="usernameLabel" layoutX="117.0" layoutY="144.0" text="ISBN">
+               <font>
+                  <Font name="Courier New" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="PasswordLabel" layoutX="117.0" layoutY="199.0" text="Member ID">
+               <font>
+                  <Font name="Courier New" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="ISBNTextField" layoutX="262.0" layoutY="143.0" />
+            <Button fx:id="borrowBookButton" layoutX="139.0" layoutY="284.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#borrowBookButtonOnAction" prefHeight="30.0" prefWidth="241.0" style="-fx-background-color: #b61525;" text="Borrow for 7 days" textFill="WHITE">
+               <font>
+                  <Font name="Courier New Bold" size="16.0" />
+               </font></Button>
+            <Label fx:id="PasswordLabel11" layoutX="250.0" layoutY="248.0">
+               <font>
+                  <Font name="Courier New" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="memberIdTextField" layoutX="262.0" layoutY="198.0" />
+            <Label fx:id="borrowBookMessageLabel" alignment="CENTER" layoutX="155.0" layoutY="239.0" prefHeight="18.0" prefWidth="212.0" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="639.0" prefWidth="642.0" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.apple.apple_lib_sys.booksBorrowedController">
+   <children>
+      <BorderPane prefHeight="639.0" prefWidth="642.0" style="-fx-background-color: #FFFFFF;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <top>
+            <AnchorPane prefHeight="115.0" prefWidth="642.0" style="-fx-background-color: #333333;" BorderPane.alignment="CENTER">
+               <children>
+                  <AnchorPane layoutY="55.2" prefHeight="48.0" prefWidth="642.0" style="-fx-background-color: #333333;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="55.0">
+                     <children>
+                        <Line endX="190.39996337890625" endY="7.629394644936838E-7" layoutX="452.0" startX="-452.0" startY="7.629394644936838E-7" stroke="WHITE" />
+                        <TextField fx:id="bookSearchBar" layoutX="97.0" layoutY="17.0" prefHeight="26.0" prefWidth="450.0" promptText="Search by ISBN, book title, author name or member ID" />
+                     </children>
+                  </AnchorPane>
+                  <Label alignment="CENTER" layoutX="222.0" layoutY="14.0" text="Book Catalogue" textAlignment="CENTER" textFill="WHITE" AnchorPane.leftAnchor="222.0" AnchorPane.rightAnchor="221.6">
+                     <font>
+                        <Font name="Courier New Bold" size="22.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </top>
+         <center>
+            <TableView fx:id="bookTable" prefHeight="521.0" prefWidth="642.0" BorderPane.alignment="CENTER">
+              <columns>
+                  <TableColumn fx:id="coverPageColumn" prefWidth="65.60000765323639" text="Cover" />
+                <TableColumn fx:id="ISBNColumn" prefWidth="70.40001678466797" text="ISBN" />
+                <TableColumn fx:id="titleColumn" prefWidth="125.5999755859375" text="Book Title" />
+                  <TableColumn fx:id="authorColumn" prefWidth="75.2000732421875" text="Author" />
+                  <TableColumn fx:id="memberIdColumn" prefWidth="82.4000244140625" text="Member ID" />
+                  <TableColumn fx:id="borrowDateColumn" prefWidth="81.60006713867188" text="Borrow Date" />
+                  <TableColumn fx:id="returnDateColumn" text="Return Date" />
+                  <TableColumn fx:id="actionsColumn" minWidth="0.0" prefWidth="58.4000244140625" text="Actions" />
+              </columns>
+            </TableView>
+         </center>
+      </BorderPane>
+   </children>
+</AnchorPane>
